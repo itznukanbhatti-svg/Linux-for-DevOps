@@ -1,0 +1,6 @@
+  21 git status
+  22 git add.
+  23 git add .
+  24 git status
+  25 git commit -m"All files are Added"
+  26 git status
